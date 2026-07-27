@@ -7,7 +7,7 @@ import io
 from datetime import datetime
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-
+TOKEN = os.environ.get("BOT_TOKEN")
 GROUP_LINK = "https://t.me/osinthere06"
 DARK_SOULS_LINK = "https://t.me/+G6rmL1hYA-o2Mjk9"
 
