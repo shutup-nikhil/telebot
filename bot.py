@@ -7,15 +7,12 @@ import io
 from datetime import datetime
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-TOKEN = "8761211629:AAEkZCyBX4sinKkTOx5Wf5bGNVm0kxKjoFY"
-ADMIN_ID = 7990697767
+
 GROUP_LINK = "https://t.me/osinthere06"
 DARK_SOULS_LINK = "https://t.me/+G6rmL1hYA-o2Mjk9"
 
 bot = telebot.TeleBot(TOKEN)
-API_URL = "https://exploitsindia.site/osint/api.php?key=anish-exploits&type=number&num="
 
-BLOCKED_NUMBERS = ["8051854018", "9097976812", "7644803982", "9835683202", "9304391953"]
 
 user_db = {}
 user_cache = {}
